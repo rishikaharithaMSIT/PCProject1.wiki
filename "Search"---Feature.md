@@ -4,7 +4,9 @@
 Once a user has logged in, they should be taken to a page where they can search for a book. Users should be able to type in the ISBN number of a book, the title of a book, or the author of a book. After performing the search, your website should display a list of possible matching results, or some sort of message if there were no matches. If the user typed in only part of a title, ISBN, or author name, your search page should find matches for those as well!
 
 ### How can we implement this?
+
 **The current status of project :** The user will be able to signup and login. On valid Login the user is redirected to home page, which shows a success message as of now.
+
 This is a step-wise process on how the search feature can be implemented.
 1. After the valid login, the user should see a page consisting of list of books and a search bar
 2. We can use similar logic used to list users in admin page to list books in home page. Here, we can make use of grids and tables to display books.
