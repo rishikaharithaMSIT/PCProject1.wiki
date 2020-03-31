@@ -17,5 +17,8 @@ There will be a navigation bar on the top with two options. One is to go back to
 * The book title will be like a heading in the middle of the page. Author name and publication year below that with a smaller size. 
 * Below that, by using a grid will be displaying the reviews(If there are any).
 
-### Add a Review:
-User can write the review in the text box and click on add on review. Reviews will be added to the database, 
+### Test cases
+* Check whether clicking on a particular book URI should change to /books/<ISBN>.
+* Should display the book details with respect to that ISBN
+* If a user directly enters this URL, it should ask for login.
+
