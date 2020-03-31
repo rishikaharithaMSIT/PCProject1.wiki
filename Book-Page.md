@@ -11,7 +11,7 @@ The details of the book that will be shown are as follows:
 There will be a navigation bar on the top with two options. One is to go back to the home page and the other one is to logout from the website.
 
 ## Implementation:
-* When the user clicks on a specific book on the home page. It should redirect to another HTML page "book_details.html". The API call will be "/book_details?<ISBN>". With the help of the ISBN number, it is easy to get the book details and send it to the book_details.html page.
+* When the user clicks on a specific book on the home page. It should redirect to another HTML page "book_details.html". The API call will be "/book/<ISBN>". With the help of the ISBN number, it is easy to get the book details and send it to the book_details.html page.
 * Need to add a new route in application.py file.
 * After retrieving the book details from the database, it will be displayed on the book page.
 * The book title will be like a heading in the middle of the page. Author name and publication year below that with a smaller size. 
